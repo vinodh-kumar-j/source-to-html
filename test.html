@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<title>sode2html</title>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body style="background-color:lightgrey;">
+<pre>
+<span class="lineno">1    </span><span class="comment">/* this is multi-line comment */</span>
+<span class="lineno">2    </span><span class="preprocess_dir">#include </span><span class="header_file">&lt;stdio.h&gt;</span>
+<span class="lineno">3    </span><span class="preprocess_dir">#include </span><span class="header_file">&lt;stdlib.h&gt;</span>
+<span class="lineno">4    </span><span class="preprocess_dir">#include </span><span class="header_file">&lt;string.h&gt;</span>
+<span class="lineno">5    </span><span class="preprocess_dir">#include </span><span class="header_file">myheader.h</span>
+<span class="lineno">6    </span>
+<span class="lineno">7    </span><span class="preprocess_dir">#define MAX_SIZE 100</span>
+<span class="lineno">8    </span><span class="preprocess_dir">#define PI 3.14159</span>
+<span class="lineno">9    </span>
+<span class="lineno">10   </span><span class="comment">// Single line comment
+<span class="lineno">11   </span></span><span class="reserved_key1">int</span> main()<span class="comment">//main function
+<span class="lineno">12   </span></span>{
+<span class="lineno">13   </span>    <span class="comment">/* welcome to emertxe */</span>
+<span class="lineno">14   </span>    <span class="reserved_key1">int</span> i;
+<span class="lineno">15   </span>    <span class="reserved_key1">float</span> num = <span class="numeric_constant">1</span>,num1 = <span class="numeric_constant">0</span>,num2=<span class="numeric_constant">0.57</span>;
+<span class="lineno">16   </span>    <span class="reserved_key1">int</span> arr0[<span class="numeric_constant">10</span>];
+<span class="lineno">17   </span>    <span class="reserved_key1">char</span> str[] = <span class="string">&quot;Hello World&quot;</span>;
+<span class="lineno">18   </span>    <span class="reserved_key1">double</span> pi = PI;
+<span class="lineno">19   </span>    <span class="reserved_key1">const</span> <span class="reserved_key1">int</span> SIZE = MAX_SIZE;
+<span class="lineno">20   </span>    <span class="reserved_key1">unsigned</span> <span class="reserved_key1">long</span> big_num = <span class="numeric_constant">1234567890</span>UL;
+<span class="lineno">21   </span>    
+<span class="lineno">22   </span>    <span class="comment">// Variable declarations with different types
+<span class="lineno">23   </span></span>    <span class="reserved_key1">short</span> s = <span class="numeric_constant">32767</span>;
+<span class="lineno">24   </span>    <span class="reserved_key1">long</span> l = <span class="numeric_constant">2147483647</span>L;
+<span class="lineno">25   </span>    <span class="reserved_key1">char</span> c = <span class="ascii_char">'A'</span>;
+<span class="lineno">26   </span>    <span class="reserved_key1">unsigned</span> <span class="reserved_key1">int</span> ui = <span class="numeric_constant">4294967295</span>U;
+<span class="lineno">27   </span>    
+<span class="lineno">28   </span>    <span class="comment">// Array and pointer examples
+<span class="lineno">29   </span></span>    <span class="reserved_key1">int</span> *ptr = &amp;i;
+<span class="lineno">30   </span>    <span class="reserved_key1">int</span> numbers[] = {<span class="numeric_constant">1</span>, <span class="numeric_constant">2</span>, <span class="numeric_constant">3</span>, <span class="numeric_constant">4</span>, <span class="numeric_constant">5</span>};
+<span class="lineno">31   </span>    <span class="reserved_key1">char</span> *message = <span class="string">&quot;Test message&quot;</span>;
+<span class="lineno">32   </span>    
+<span class="lineno">33   </span>    <span class="comment">// Struct example
+<span class="lineno">34   </span></span>    <span class="reserved_key1">struct</span> Point {
+<span class="lineno">35   </span>        <span class="reserved_key1">int</span> x;
+<span class="lineno">36   </span>        <span class="reserved_key1">int</span> y;
+<span class="lineno">37   </span>    } point = {<span class="numeric_constant">10</span>, <span class="numeric_constant">20</span>};
+<span class="lineno">38   </span>    
+<span class="lineno">39   </span>    <span class="comment">// Union example
+<span class="lineno">40   </span></span>    <span class="reserved_key1">union</span> Data {
+<span class="lineno">41   </span>        <span class="reserved_key1">int</span> i;
+<span class="lineno">42   </span>        <span class="reserved_key1">float</span> f;
+<span class="lineno">43   </span>        <span class="reserved_key1">char</span> str[<span class="numeric_constant">20</span>];
+<span class="lineno">44   </span>    } data;
+<span class="lineno">45   </span>    
+<span class="lineno">46   </span>    <span class="comment">// Enum example
+<span class="lineno">47   </span></span>    <span class="reserved_key1">enum</span> Color {RED, GREEN, BLUE} color = RED;
+<span class="lineno">48   </span>    
+<span class="lineno">49   </span>    <span class="comment">// Preprocessor conditional
+<span class="lineno">50   </span></span>    <span class="preprocess_dir">#ifdef DEBUG</span>
+<span class="lineno">51   </span>        printf(<span class="string">&quot;Debug mode enabled\n&quot;</span>);
+<span class="lineno">52   </span>    <span class="preprocess_dir">#endif</span>
+<span class="lineno">53   </span>    
+<span class="lineno">54   </span>    <span class="reserved_key2">for</span>(i=<span class="numeric_constant">0</span>;i&lt;=<span class="numeric_constant">7</span>;i++) 
+<span class="lineno">55   </span>    {
+<span class="lineno">56   </span>        <span class="reserved_key2">if</span>(i==<span class="numeric_constant">5</span>)
+<span class="lineno">57   </span>        {
+<span class="lineno">58   </span>            printf(<span class="string">&quot;break with i value as ----&gt; %d\n&quot;</span>,i);
+<span class="lineno">59   </span>            <span class="reserved_key2">break</span>;
+<span class="lineno">60   </span>        }
+<span class="lineno">61   </span>        printf(<span class="string">&quot;%d\n&quot;</span>,i);
+<span class="lineno">62   </span>    }
+<span class="lineno">63   </span>    
+<span class="lineno">64   </span>    <span class="comment">// Switch statement
+<span class="lineno">65   </span></span>    <span class="reserved_key2">switch</span>(color) {
+<span class="lineno">66   </span>        <span class="reserved_key2">case</span> RED:
+<span class="lineno">67   </span>            printf(<span class="string">&quot;Color is red\n&quot;</span>);
+<span class="lineno">68   </span>            <span class="reserved_key2">break</span>;
+<span class="lineno">69   </span>        <span class="reserved_key2">case</span> GREEN:
+<span class="lineno">70   </span>            printf(<span class="string">&quot;Color is green\n&quot;</span>);
+<span class="lineno">71   </span>            <span class="reserved_key2">break</span>;
+<span class="lineno">72   </span>        <span class="reserved_key2">case</span> BLUE:
+<span class="lineno">73   </span>            printf(<span class="string">&quot;Color is blue\n&quot;</span>);
+<span class="lineno">74   </span>            <span class="reserved_key2">break</span>;
+<span class="lineno">75   </span>        <span class="reserved_key2">default</span>:
+<span class="lineno">76   </span>            printf(<span class="string">&quot;Unknown color\n&quot;</span>);
+<span class="lineno">77   </span>    }
+<span class="lineno">78   </span>    
+<span class="lineno">79   </span>    <span class="comment">// While loop
+<span class="lineno">80   </span></span>    <span class="reserved_key1">int</span> j = <span class="numeric_constant">0</span>;
+<span class="lineno">81   </span>    <span class="reserved_key2">while</span>(j &lt; <span class="numeric_constant">5</span>) {
+<span class="lineno">82   </span>        printf(<span class="string">&quot;j = %d\n&quot;</span>, j);
+<span class="lineno">83   </span>        j++;
+<span class="lineno">84   </span>    }
+<span class="lineno">85   </span>    
+<span class="lineno">86   </span>    <span class="comment">// Do-while loop
+<span class="lineno">87   </span></span>    <span class="reserved_key1">int</span> k = <span class="numeric_constant">0</span>;
+<span class="lineno">88   </span>    <span class="reserved_key2">do</span> {
+<span class="lineno">89   </span>        printf(<span class="string">&quot;k = %d\n&quot;</span>, k);
+<span class="lineno">90   </span>        k++;
+<span class="lineno">91   </span>    } <span class="reserved_key2">while</span>(k &lt; <span class="numeric_constant">3</span>);
+<span class="lineno">92   </span>    
+<span class="lineno">93   </span>    <span class="comment">// Function calls with different argument types
+<span class="lineno">94   </span></span>    printf(<span class="string">&quot;String: %s\n&quot;</span>, str);
+<span class="lineno">95   </span>    printf(<span class="string">&quot;Character: %c\n&quot;</span>, c);
+<span class="lineno">96   </span>    printf(<span class="string">&quot;Integer: %d\n&quot;</span>, i);
+<span class="lineno">97   </span>    printf(<span class="string">&quot;Float: %.2f\n&quot;</span>, num2);
+<span class="lineno">98   </span>    printf(<span class="string">&quot;Double: %.5f\n&quot;</span>, pi);
+<span class="lineno">99   </span>    printf(<span class="string">&quot;Pointer: %p\n&quot;</span>, (<span class="reserved_key1">void</span>*)ptr);
+<span class="lineno">100  </span>    printf(<span class="string">&quot;Unsigned: %u\n&quot;</span>, ui);
+<span class="lineno">101  </span>    printf(<span class="string">&quot;Long: %ld\n&quot;</span>, l);
+<span class="lineno">102  </span>    printf(<span class="string">&quot;Short: %hd\n&quot;</span>, s);
+<span class="lineno">103  </span>    
+<span class="lineno">104  </span>    <span class="comment">// Bitwise operations
+<span class="lineno">105  </span></span>    <span class="reserved_key1">int</span> a = <span class="numeric_constant">5</span>, b = <span class="numeric_constant">3</span>;
+<span class="lineno">106  </span>    printf(<span class="string">&quot;a &amp; b = %d\n&quot;</span>, a &amp; b);
+<span class="lineno">107  </span>    printf(<span class="string">&quot;a | b = %d\n&quot;</span>, a | b);
+<span class="lineno">108  </span>    printf(<span class="string">&quot;a ^ b = %d\n&quot;</span>, a ^ b);
+<span class="lineno">109  </span>    printf(<span class="string">&quot;~a = %d\n&quot;</span>, ~a);
+<span class="lineno">110  </span>    printf(<span class="string">&quot;a &lt;&lt; 1 = %d\n&quot;</span>, a &lt;&lt; <span class="numeric_constant">1</span>);
+<span class="lineno">111  </span>    printf(<span class="string">&quot;a &gt;&gt; 1 = %d\n&quot;</span>, a &gt;&gt; <span class="numeric_constant">1</span>);
+<span class="lineno">112  </span>    
+<span class="lineno">113  </span>    <span class="comment">// Ternary operator
+<span class="lineno">114  </span></span>    <span class="reserved_key1">int</span> max = (a &gt; b) ? a : b;
+<span class="lineno">115  </span>    printf(<span class="string">&quot;Max of %d and %d is %d\n&quot;</span>, a, b, max);
+<span class="lineno">116  </span>    
+<span class="lineno">117  </span>    <span class="comment">// Sizeof operator
+<span class="lineno">118  </span></span>    printf(<span class="string">&quot;Size of int: %zu\n&quot;</span>, <span class="reserved_key2">sizeof</span>(<span class="reserved_key1">int</span>));
+<span class="lineno">119  </span>    printf(<span class="string">&quot;Size of float: %zu\n&quot;</span>, <span class="reserved_key2">sizeof</span>(<span class="reserved_key1">float</span>));
+<span class="lineno">120  </span>    printf(<span class="string">&quot;Size of double: %zu\n&quot;</span>, <span class="reserved_key2">sizeof</span>(<span class="reserved_key1">double</span>));
+<span class="lineno">121  </span>    printf(<span class="string">&quot;Size of char: %zu\n&quot;</span>, <span class="reserved_key2">sizeof</span>(<span class="reserved_key1">char</span>));
+<span class="lineno">122  </span>    
+<span class="lineno">123  </span>    printf(<span class="string">&quot;after loop value of i - %d\n&quot;</span>,i);
+<span class="lineno">124  </span>    ~i;
+<span class="lineno">125  </span>    
+<span class="lineno">126  </span>    <span class="reserved_key2">return</span> <span class="numeric_constant">0</span>;
+<span class="lineno">127  </span>
+<span class="lineno">128  </span></pre>
+</body>
+</html>
